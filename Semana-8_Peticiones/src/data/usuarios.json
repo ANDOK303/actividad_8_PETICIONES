@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "nombre": "ALejandro",
+        "apellido": "Max",
+        "edad": 21,
+        "correo": "a@gmail.com",
+        "contrasena": 123,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 2,
+        "nombre": "Algo",
+        "apellido": "Algo",
+        "edad": 2,
+        "correo": "asasdasd",
+        "contrasena": 13,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 3,
+        "nombre": "Juanito",
+        "apellido": "Peres",
+        "edad": 2,
+        "correo": "asasdasd",
+        "contrasena": 13,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 4,
+        "nombre": "Mario",
+        "apellido": "Campa",
+        "edad": 2,
+        "correo": "asasdasd",
+        "contrasena": 13,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 5,
+        "nombre": "Pedro",
+        "apellido": "Juarez",
+        "edad": 78,
+        "correo": "p@gmail.com",
+        "contrasena": 456,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 6,
+        "nombre": "Pedro",
+        "apellido": "Juarez",
+        "edad": 78,
+        "correo": "p@gmail.com",
+        "contrasena": 456,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    },
+    {
+        "id": 7,
+        "nombre": "Andokitoxddddd",
+        "apellido": "Gonzalez",
+        "edad": 18,
+        "correo": "andres@correo.com",
+        "contrasena": 1234,
+        "rol": "ADMIN",
+        "estado": "ACTIVO"
+    }
+]

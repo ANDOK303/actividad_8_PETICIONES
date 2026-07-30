@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "nombre": "Farmacia Central",
+        "direccion": "Zona 1, Guatemala",
+        "telefono": "22334455",
+        "horario": "8:00 - 20:00",
+        "estado": "ACTIVO"
+    }
+]
